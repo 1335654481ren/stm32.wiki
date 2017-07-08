@@ -1,3 +1,5 @@
 Welcome to the stm32 wiki!
 
 ubuntu16.04 环境下搭建stm32开发环境
+
+http://blog.csdn.net/dtrs001/article/details/48913113
